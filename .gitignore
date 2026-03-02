@@ -1,0 +1,21 @@
+# k6 output files
+summary.json
+*.json
+
+# Excel reports (uncomment if you don't want to track reports)
+# *.xlsx
+
+# Environment files
+.env
+.env.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
